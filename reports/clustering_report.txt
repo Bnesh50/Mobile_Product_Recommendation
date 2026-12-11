@@ -1,0 +1,49 @@
+MOBILE PRODUCT RECOMMENDATION SYSTEM
+K-MEANS CLUSTERING REPORT
+==================================================
+
+Total Products: 22
+Optimal K: 2
+Silhouette Score: 0.2346
+
+CLUSTER EVALUATION
+ clusters  silhouette_score    inertia
+        2          0.234643 163.689233
+        3          0.201953 127.973687
+        4          0.164288 109.899207
+        5          0.167263  91.622111
+        6          0.162819  81.846601
+        7          0.146135  70.411020
+        8          0.149059  60.308249
+        9          0.167466  51.566899
+       10          0.131716  47.827956
+
+CLUSTER SUMMARY
+ cluster  product_count  average_price_usd  average_rating  average_battery_rating  average_camera_rating  average_performance_rating  average_design_rating  average_display_rating  positive_share    cluster_name
+       0              8         767.996464        3.091706                2.699934               2.692845                    2.690110               2.690369                2.700926        0.534617       Mid-Range
+       1             14         711.253633        3.131099                2.727758               2.731846                    2.733247               2.726879                2.729613        0.549107 Budget-Oriented
+
+PRODUCT CLUSTER ASSIGNMENTS
+   brand           model  cluster    cluster_name
+   Apple       iPhone 13        1 Budget-Oriented
+   Apple       iPhone 14        1 Budget-Oriented
+   Apple   iPhone 15 Pro        0       Mid-Range
+   Apple       iPhone SE        0       Mid-Range
+  Google         Pixel 6        1 Budget-Oriented
+  Google        Pixel 7a        1 Budget-Oriented
+  Google         Pixel 8        1 Budget-Oriented
+Motorola         Edge 50        0       Mid-Range
+Motorola    Moto G Power        1 Budget-Oriented
+Motorola         Razr 40        0       Mid-Range
+ OnePlus     OnePlus 11R        0       Mid-Range
+ OnePlus      OnePlus 12        1 Budget-Oriented
+ OnePlus  OnePlus Nord 3        1 Budget-Oriented
+  Realme   Realme 12 Pro        1 Budget-Oriented
+  Realme Realme Narzo 70        1 Budget-Oriented
+ Samsung      Galaxy A55        0       Mid-Range
+ Samsung  Galaxy Note 20        1 Budget-Oriented
+ Samsung      Galaxy S24        0       Mid-Range
+ Samsung   Galaxy Z Flip        1 Budget-Oriented
+  Xiaomi       Mi 13 Pro        0       Mid-Range
+  Xiaomi         Poco X6        1 Budget-Oriented
+  Xiaomi   Redmi Note 13        1 Budget-Oriented

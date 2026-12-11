@@ -1,0 +1,6 @@
+selected_product,recommended_brand,recommended_model,price_usd,average_rating,cluster_name,similarity_score,similarity_percentage,similar_features
+Xiaomi Poco X6,Motorola,Razr 40,506.1640709812109,3.1039665970772443,Mid-Range,0.5922,59.22,"average_battery_rating, log_review_count, negative_share"
+Xiaomi Poco X6,Realme,Realme Narzo 70,392.1875813177648,3.120378092855157,Budget-Oriented,0.4246,42.46,"average_camera_rating, average_rating, negative_share"
+Xiaomi Poco X6,Xiaomi,Redmi Note 13,449.67921862348174,3.113765182186235,Budget-Oriented,0.2745,27.45,"average_price_usd, average_camera_rating, average_rating"
+Xiaomi Poco X6,OnePlus,OnePlus 12,670.1247610848042,3.128712871287129,Budget-Oriented,0.1877,18.77,"log_review_count, average_display_rating, average_rating"
+Xiaomi Poco X6,Realme,Realme 12 Pro,394.441702970297,3.1405940594059407,Budget-Oriented,0.1783,17.83,"average_performance_rating, average_price_usd, average_camera_rating"

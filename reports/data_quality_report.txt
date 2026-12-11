@@ -1,0 +1,94 @@
+MOBILE PRODUCT RECOMMENDATION SYSTEM
+DATA QUALITY REPORT
+=============================================
+
+Original Records: 50000
+Final Records: 50000
+Original Columns: 22
+Final Columns: 22
+Duplicates Removed: 0
+Remaining Duplicates: 0
+Remaining Missing Values: 0
+
+MISSING VALUES BY COLUMN
+review_id               0
+customer_name           0
+age                     0
+brand                   0
+model                   0
+price_usd               0
+price_local             0
+currency                0
+exchange_rate_to_usd    0
+rating                  0
+sentiment               0
+country                 0
+language                0
+review_date             0
+verified_purchase       0
+battery_life_rating     0
+camera_rating           0
+performance_rating      0
+design_rating           0
+display_rating          0
+helpful_votes           0
+source                  0
+
+DATA TYPES
+review_id                        int64
+customer_name                   string
+age                            float64
+brand                           string
+model                           string
+price_usd                      float64
+price_local                    Float64
+currency                        string
+exchange_rate_to_usd           float64
+rating                         float64
+sentiment                       string
+country                         string
+language                        string
+review_date             datetime64[us]
+verified_purchase                 bool
+battery_life_rating            float64
+camera_rating                  float64
+performance_rating             float64
+design_rating                  float64
+display_rating                 float64
+helpful_votes                  float64
+source                          string
+
+BRAND DISTRIBUTION
+brand
+Xiaomi      7241
+Google      7234
+Apple       7144
+OnePlus     7136
+Realme      7132
+Motorola    7061
+Samsung     7052
+
+MODEL DISTRIBUTION
+model
+Realme Narzo 70    3597
+Realme 12 Pro      3535
+Redmi Note 13      2470
+Pixel 7a           2468
+Mi 13 Pro          2445
+OnePlus 11R        2433
+Razr 40            2395
+Pixel 8            2387
+OnePlus Nord 3     2380
+Pixel 6            2379
+Moto G Power       2351
+Poco X6            2326
+OnePlus 12         2323
+Edge 50            2315
+iPhone SE          1796
+iPhone 15 Pro      1793
+Galaxy Note 20     1789
+iPhone 14          1788
+Galaxy A55         1788
+iPhone 13          1767
+Galaxy S24         1761
+Galaxy Z Flip      1714

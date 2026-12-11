@@ -1,0 +1,17 @@
+SELECTED MACHINE LEARNING FEATURES
+=============================================
+
+average_price_usd
+average_rating
+average_battery_rating
+average_camera_rating
+average_performance_rating
+average_design_rating
+average_display_rating
+positive_share
+neutral_share
+negative_share
+log_review_count
+
+Total Features: 11
+Total Product Profiles: 22

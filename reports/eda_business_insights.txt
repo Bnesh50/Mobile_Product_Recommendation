@@ -1,0 +1,70 @@
+MOBILE PRODUCT RECOMMENDATION SYSTEM
+EXPLORATORY DATA ANALYSIS REPORT
+==================================================
+
+Total Reviews: 50000
+Number of Brands: 7
+Number of Models: 22
+Average Customer Rating: 3.12
+Average Mobile Price (USD): 689.80
+
+KEY BUSINESS INSIGHTS
+----------------------------------------
+Brand with Most Reviews: Xiaomi
+Highest Average Rated Model: iPhone 14
+Most Common Sentiment: Positive
+Highest Rated Feature: display_rating
+Lowest Rated Feature: design_rating
+Country with Most Reviews: USA
+
+BRAND REVIEW DISTRIBUTION
+----------------------------------------
+brand
+Xiaomi      7241
+Google      7234
+Apple       7144
+OnePlus     7136
+Realme      7132
+Motorola    7061
+Samsung     7052
+
+MODEL AVERAGE RATINGS
+----------------------------------------
+model
+iPhone 14          3.176174
+iPhone 13          3.150538
+Galaxy Note 20     3.144215
+Realme 12 Pro      3.140594
+OnePlus Nord 3     3.136555
+OnePlus 12         3.128713
+Galaxy Z Flip      3.128355
+Pixel 8            3.122748
+Moto G Power       3.122501
+Realme Narzo 70    3.120378
+Pixel 7a           3.119530
+Poco X6            3.119089
+Redmi Note 13      3.113765
+Pixel 6            3.112232
+OnePlus 11R        3.112207
+Razr 40            3.103967
+iPhone SE          3.096882
+Mi 13 Pro          3.093661
+Galaxy A55         3.088926
+Edge 50            3.087257
+iPhone 15 Pro      3.079197
+Galaxy S24         3.071550
+
+FEATURE AVERAGES
+----------------------------------------
+battery_life_rating    2.71800
+camera_rating          2.71764
+performance_rating     2.71962
+design_rating          2.71396
+display_rating         2.72128
+
+SENTIMENT DISTRIBUTION
+----------------------------------------
+sentiment
+Positive    27204
+Neutral     12639
+Negative    10157
